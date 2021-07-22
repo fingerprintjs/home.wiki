@@ -64,6 +64,7 @@
 ## Packages
 
 - The name of the package should reflect the `<product>-<project-name>` with the respect to the package registry guidelines
+- In most cases, `<language/platform>` should be omitted since package registries are language or platform-specific
 - The name of the package should follow package registry conventions, e.g. on npm @fingerprintjs/fingerprintjs-agent or Nuget: FingeprintJS.Botd.Client
 
 ### Examples
