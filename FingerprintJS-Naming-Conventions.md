@@ -8,6 +8,8 @@
 
 ---
 
+*In general, `<placeholders>` should be in kebab case only, example: `fingerprintjs-agent`*
+
 ### Is the repository related to the company's product?
 
 #### Format: `<product>-<project-name>-<language/platform>`
@@ -34,7 +36,7 @@
 - `blog` - optional, mandatory if repository supports article and is not explanatory enough without supporting content
 - `<name-of-blog-or-example>` - mandatory, should be descriptive or aligned with the blogpost name, if related to product, should start with product name
   - Examples: `adblocker-fingerprinting`, `audio-fingerprinting`, `fingerprintjs-react`
-- `<type>` - optional, might be ommited if not used for blog
+- `<type>` - mandatory, describes type of the supporting content
   - *Examples:  `demo`, `example`*
 
 #### Examples
@@ -64,11 +66,10 @@
 ## Packages
 
 - The name of the package should reflect the `<product>-<project-name>` with the respect to the package registry guidelines
-- In most cases, `<language/platform>` should be omitted since package registries are language or platform-specific
 - The name of the package should follow package registry conventions, e.g. on npm @fingerprintjs/fingerprintjs-agent or Nuget: FingeprintJS.Botd.Client
 
 ### Examples
 
 - `@fingerprintjs/fingerprintjs-agent` or `@fingerprintjs/fingerprintjs-client`
-- `@fingerprintjs/fingerprintjs-pro-agent` or `@fingerprintjs/fingerprintjs-pro-agent-client`
-- `@fpjs-incubator/botd-agent` migh be renamed in the future to `@fingerprintjs/botd-agent`
+- `@fingerprintjs/fingerprintjs-pro-agent` or `@fingerprintjs/fingerprintjs-pro-client`
+- `@fpjs-incubator/botd-agent` might be renamed in the future to `@fingerprintjs/botd-agent`
