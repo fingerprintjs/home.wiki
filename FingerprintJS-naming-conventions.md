@@ -1,8 +1,13 @@
-# Repositories and packages naming conventions
+## FingerprintJS Pro product
+### API keys
+- `public API key` is used to set up the [javascript agent](https://dev.fingerprintjs.com/docs/quick-start-guide),
+- `secret API key` is needed for the [server API](https://dev.fingerprintjs.com/docs/server-api#authentication) authentication.
+
+## Repositories and packages naming conventions
 
 *All new public repositories and packages should follow naming conventions, we don't want to rename existing projects. Provided examples are for visualizing all currently available repositories with the proposed naming conventions.*
 
-## Repositories
+### Repositories
 
 *The main idea in the proposed naming convention is to provide easy readability and information to the developers. Moreover, it will help us make the organization consistent. In most cases, the developer is interested in the repositories belonging to a specific product, therefore, the repository name starts with the product name. Then developer is looking for the specific project for his/her needs for the specific platform. Therefore `<project-name>-<language/platform>` suffix.*
 
@@ -10,9 +15,9 @@
 
 *In general, `<placeholders>` should be in kebab case only, example: `fingerprintjs-agent`*
 
-### Is the repository related to the company's product?
+#### Is the repository related to the company's product?
 
-#### Format: `<product>-<project-name>-<language/platform>`
+##### Format: `<product>-<project-name>-<language/platform>`
 
 - `<product>` - mandatory, related product
   - *Examples: `fingerprintjs`, `fingerprintjs-pro`, `botd`*
@@ -21,7 +26,7 @@
 - `<language/platform>` - optional, use when makes sense or it's plausible there will be available the same functionality for different language/platform in the future. Mostly apply to agents, wrappers, or SDKs.
   - *Examples: `javascript`, `node`, `react`, `python`*
 
-#### Examples
+##### Examples
 
 - `fingerprintjs-agent` or `fingerprintjs-client`
 - `botd-agent` or `botd-client`
@@ -29,9 +34,9 @@
 - `fingerprint-android-client` or `fingerprintjs-android-client`
 ---
 
-### Is the repository related to the content, blog post, article, or video? Is it just an example without any supporting content?
+#### Is the repository related to the content, blog post, article, or video? Is it just an example without any supporting content?
 
-#### Format: `blog-<name-of-blog-or example>-<type>`
+##### Format: `blog-<name-of-blog-or example>-<type>`
 
 - `blog` - optional, mandatory if repository supports article and is not explanatory enough without supporting content
 - `<name-of-blog-or-example>` - mandatory, should be descriptive or aligned with the blogpost name, if related to product, should start with product name
@@ -39,7 +44,7 @@
 - `<type>` - mandatory, describes type of the supporting content
   - *Examples:  `demo`, `example`*
 
-#### Examples
+##### Examples
 
 - `blog-adblocker-fingerprinting-demo`
 - `blog-fingerprintjs-php-example`
@@ -49,13 +54,13 @@
 - `fingerprintjs-react-example`
 ---
 
-### Does not fit into any category above?
+#### Does not fit into any category above?
 
-#### Format: `<name-of-the-project>`
+##### Format: `<name-of-the-project>`
 
 - `<name-of-the-project>` - should be descriptive
 
-#### Examples
+##### Examples
 
 - `fingerprintjs.com`
 - `nice-pg-sql-toolkit`
@@ -63,12 +68,12 @@
 
 ---
 
-## Packages
+### Packages
 
 - The name of the package should reflect the `<product>-<project-name>` with the respect to the package registry guidelines
 - The name of the package should follow package registry conventions, e.g. on npm @fingerprintjs/fingerprintjs-agent or Nuget: FingeprintJS.Botd.Client
 
-### Examples
+#### Examples
 
 - `@fingerprintjs/fingerprintjs-agent` or `@fingerprintjs/fingerprintjs-client`
 - `@fingerprintjs/fingerprintjs-pro-agent` or `@fingerprintjs/fingerprintjs-pro-client`
