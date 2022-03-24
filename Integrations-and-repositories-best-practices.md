@@ -1,3 +1,5 @@
+[Work in progress]
+
 ## Naming conventions
 All repositories should follow [naming conventions](https://github.com/fingerprintjs/home/wiki/FingerprintJS-Naming-Conventions)
 
