@@ -1,0 +1,69 @@
+## [WIP] This document is working draft
+
+For preparing the repository to release, please check the next steps.
+
+* [Repository name](#Repository-name)
+* [Dedicate a maintainer](#Dedicate-a-maintainer)
+* [Community profile](#Community-profile)
+* [Badges](#Badges)
+* [Tests](#Tests)
+* [Continuous Integration](#Continuous-Integration)
+* [Security](#Security)
+* [Review](#Review)
+
+# Repository name
+
+The repository name should follow [naming conventions](https://github.com/fingerprintjs/home/wiki/FingerprintJS-Naming-Conventions).
+
+# Dedicate a maintainer
+
+It's essential to decide who's going to be responsible for the repository. Every repository needs to have an owner (a person or a team) who will actively:
+* set the right expectations about the project
+* keep the repository in a good shape
+
+Mark this user into the [CODEOWNERS](https://help.github.com/articles/about-code-owners/) file. See an [example](https://github.com/fingerprintjs/home/blob/main/.github/CODEOWNERS).
+
+# Community profile
+Fill out the next parts
+* Description
+* Readme
+* Contributing
+* License
+
+# Badges
+Use badges to make it easy to find basic information about the status of the project.
+
+Examples:
+* Build status <a href="https://github.com/fingerprintjs/fingerprintjs/actions/workflows/test.yml">
+    <img src="https://github.com/fingerprintjs/fingerprintjs/actions/workflows/test.yml/badge.svg?branch=v2" alt="Build status">
+  </a>
+* Current NPM version <a href="https://www.npmjs.com/package/@fingerprintjs/fingerprintjs">
+    <img src="https://img.shields.io/npm/v/@fingerprintjs/fingerprintjs.svg" alt="Current NPM version">
+  </a>
+* Discord server <a href="https://discord.gg/39EpE2neBg">
+    <img src="https://img.shields.io/discord/852099967190433792?style=for-the-badge&label=Discord&logo=Discord&logoColor=white" alt="Discord server">
+  </a>
+
+# Tests
+
+Include at least a basic set of (unit) tests.
+
+# Continuous Integration
+
+Set up a build agent - [GitHub Actions](GitHub Actions)
+* Make it run tests
+* Fail builds on failed tests
+
+# Security
+
+* Protect the master branch
+* Access to the repository should be granted only to groups, not users
+* Use integrations group for reading access
+* Use a project group with minimum members for writing access
+* Setup dependabot for detecting vulnerabilities
+
+# Review
+
+Ask teammates for review to check the next things:
+* Code is supportable and does what it should
+* There are no secrets and other sensitive data in the repository
