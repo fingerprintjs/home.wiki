@@ -72,3 +72,4 @@ Set up a build agent - [GitHub Actions](GitHub Actions)
 Ask teammates for review to check the next things:
 * Code is supportable and does what it should
 * There are no secrets and other sensitive data in the repository
+* Try to use this integration as client
