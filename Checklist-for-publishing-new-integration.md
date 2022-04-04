@@ -1,4 +1,4 @@
-## [WIP] This document is working draft
+## [WIP] This document is a working draft
 
 For preparing the repository to release, please check the next steps.
 
