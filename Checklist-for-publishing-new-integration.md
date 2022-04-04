@@ -6,6 +6,7 @@ For preparing the repository to release, please check the next steps.
 * [Dedicate a maintainer](#Dedicate-a-maintainer)
 * [Community profile](#Community-profile)
 * [Badges](#Badges)
+* [Documentation](#Documentation)
 * [Tests](#Tests)
 * [Continuous Integration](#Continuous-Integration)
 * [Security](#Security)
@@ -32,6 +33,10 @@ Fill out the next parts
 
 # Badges
 Use badges to make it easy to find basic information about the status of the project.
+
+# Documentation
+* Write usage documentation in [website integrations area](https://dev.fingerprintjs.com/docs/)
+* Write API documentation in the repository, add a link to usage documentation at website
 
 Examples:
 * Build status <a href="https://github.com/fingerprintjs/fingerprintjs/actions/workflows/test.yml">
