@@ -35,8 +35,8 @@ Fill out the next parts
 Use badges to make it easy to find basic information about the status of the project.
 
 # Documentation
-* Write usage documentation in [website integrations area](https://dev.fingerprintjs.com/docs/)
-* Write API documentation in the repository, add a link to usage documentation at website
+* Write usage documentation in the [website integrations section](https://dev.fingerprintjs.com/docs/)
+* Write API documentation in the repository, add a link to usage documentation at the website
 
 Examples:
 * Build status <a href="https://github.com/fingerprintjs/fingerprintjs/actions/workflows/test.yml">
@@ -72,4 +72,4 @@ Set up a build agent - [GitHub Actions](GitHub Actions)
 Ask teammates for review to check the next things:
 * Code is supportable and does what it should
 * There are no secrets and other sensitive data in the repository
-* Try to use this integration as client
+* Try to use this integration as a client
