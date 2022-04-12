@@ -56,7 +56,7 @@ Include at least a basic set of (unit) tests.
 
 # Continuous Integration
 
-Set up a build agent - [GitHub Actions](GitHub Actions)
+Set up a build agent - [GitHub Actions](https://github.com/features/actions)
 * Make it run tests
 * Fail builds on failed tests
 
