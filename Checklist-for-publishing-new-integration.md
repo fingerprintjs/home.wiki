@@ -34,10 +34,6 @@ Fill out the next parts
 # Badges
 Use badges to make it easy to find basic information about the status of the project.
 
-# Documentation
-* Write usage documentation in the [website integrations section](https://dev.fingerprintjs.com/docs/)
-* Write API documentation in the repository, add a link to usage documentation at the website
-
 Examples:
 * Build status <a href="https://github.com/fingerprintjs/fingerprintjs/actions/workflows/test.yml">
     <img src="https://github.com/fingerprintjs/fingerprintjs/actions/workflows/test.yml/badge.svg?branch=v2" alt="Build status">
@@ -46,8 +42,13 @@ Examples:
     <img src="https://img.shields.io/npm/v/@fingerprintjs/fingerprintjs.svg" alt="Current NPM version">
   </a>
 * Discord server <a href="https://discord.gg/39EpE2neBg">
-    <img src="https://img.shields.io/discord/852099967190433792?style=for-the-badge&label=Discord&logo=Discord&logoColor=white" alt="Discord server">
+    <img src="https://img.shields.io/discord/852099967190433792?style=logo&label=Discord&logo=Discord&logoColor=white" alt="Discord server">
   </a>
+  </a>
+
+# Documentation
+* Write usage documentation in the [website integrations section](https://dev.fingerprintjs.com/docs/)
+* Write API documentation in the repository, add a link to usage documentation at the website
 
 # Tests
 
