@@ -9,6 +9,8 @@
 
 ### Repositories
 
+For new repositories it's recommended to use `main` branch instead of `master`.
+
 *The main idea in the proposed naming convention is to provide easy readability and information to the developers. Moreover, it will help us make the organization consistent. In most cases, the developer is interested in the repositories belonging to a specific product, therefore, the repository name starts with the product name. Then developer is looking for the specific project for his/her needs for the specific platform. Therefore `<project-name>-<language/platform>` suffix.*
 
 ---
