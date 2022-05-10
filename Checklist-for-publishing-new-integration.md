@@ -14,7 +14,8 @@ For preparing the repository to release, please check the next steps.
 
 # Repository name
 
-The repository name should follow [naming conventions](https://github.com/fingerprintjs/home/wiki/FingerprintJS-Naming-Conventions).
+- The repository name should follow [naming conventions](https://github.com/fingerprintjs/home/wiki/FingerprintJS-Naming-Conventions).
+- `main` branch instead of `master` branch is used.
 
 # Dedicate a maintainer
 
