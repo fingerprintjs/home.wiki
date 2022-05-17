@@ -11,6 +11,7 @@ For preparing the repository to release, please check the next steps.
 * [Continuous Integration](#Continuous-Integration)
 * [Security](#Security)
 * [Review](#Review)
+* [Publishing](#Publishing)
 
 # Repository name
 
@@ -63,7 +64,7 @@ Set up a build agent - [GitHub Actions](https://github.com/features/actions)
 
 # Security
 
-* Protect the master branch
+* Protect the main branch
 * Access to the repository should be granted only to groups, not users
 * Use integrations group for reading access
 * Use a project group with minimum members for writing access
@@ -71,7 +72,13 @@ Set up a build agent - [GitHub Actions](https://github.com/features/actions)
 
 # Review
 
-Ask teammates for review to check the next things:
+Ask teammates for review to check the following things:
 * Code is supportable and does what it should
 * There are no secrets and other sensitive data in the repository
 * Try to use this integration as a client
+
+# Publishing
+* Don't automate the publishing of sensitive packages.
+* Use [environments](https://docs.github.com/en/actions/deployment/targeting-different-environments/using-environments-for-deployment) to store secrets, not in `Repository secrets` or `Organization secrets`
+  * Restrict branches that allowed to run publishing workflow
+  * Require review before starting publishing workflow
