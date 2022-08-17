@@ -3,6 +3,7 @@
 For preparing the repository to release, please check the next steps.
 
 * [Repository name](#Repository-name)
+* [Tags](#Tags)
 * [Dedicate a maintainer](#Dedicate-a-maintainer)
 * [Community profile](#Community-profile)
 * [Badges](#Badges)
@@ -17,6 +18,13 @@ For preparing the repository to release, please check the next steps.
 
 - The repository name should follow [naming conventions](https://github.com/fingerprintjs/home/wiki/FingerprintJS-Naming-Conventions).
 - `main` branch instead of `master` branch is used.
+
+# Tags
+
+Use the list of tags below to describe Fingerprint integration:
+```
+<programming-language>, browser, detection, fingerprint, identification, fingerprinting, browser-fingerprinting, browser-fingerprint, fraud-detection, fraud, audio-fingerprinting, fingerprintjs, visitor-identifier
+```
 
 # Dedicate a maintainer
 
