@@ -23,7 +23,10 @@ For preparing the repository to release, please check the next steps.
 
 Use the list of tags below to describe Fingerprint integration:
 ```
-<programming-language>, browser, detection, fingerprint, identification, fingerprinting, browser-fingerprinting, browser-fingerprint, fraud-detection, fraud, audio-fingerprinting, fingerprintjs, visitor-identifier
+<programming-language>, browser, detection, fingerprint, 
+identification, fingerprinting, browser-fingerprinting, browser-fingerprint, 
+fraud-detection, fraud, audio-fingerprinting, fingerprintjs, fingerprintjs-pro,
+visitor-identifier
 ```
 
 # Dedicate a maintainer
