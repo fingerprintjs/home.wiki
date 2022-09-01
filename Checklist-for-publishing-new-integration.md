@@ -1,4 +1,4 @@
-## [WIP] This document is a working draft
+## This is a living document and is subject to change.
 
 For preparing the repository to release, please check the next steps.
 
@@ -13,13 +13,14 @@ For preparing the repository to release, please check the next steps.
 * [Security](#Security)
 * [Review](#Review)
 * [Publishing](#Publishing)
+* [Misc](#Misc)
 
-# Repository name
+## Repository name
 
 - The repository name should follow [naming conventions](https://github.com/fingerprintjs/home/wiki/FingerprintJS-Naming-Conventions).
 - `main` branch instead of `master` branch is used.
 
-# Tags
+## Tags
 
 Use the list of tags below to describe Fingerprint integration:
 ```
@@ -29,7 +30,7 @@ fraud-detection, fraud, audio-fingerprinting, fingerprintjs, fingerprintjs-pro,
 visitor-identifier
 ```
 
-# Dedicate a maintainer
+## Dedicate a maintainer
 
 It's essential to decide who's going to be responsible for the repository. Every repository needs to have an owner (a person or a team) who will actively:
 * set the right expectations about the project
@@ -37,14 +38,14 @@ It's essential to decide who's going to be responsible for the repository. Every
 
 Mark this user into the [CODEOWNERS](https://help.github.com/articles/about-code-owners/) file. See an [example](https://github.com/fingerprintjs/home/blob/main/.github/CODEOWNERS).
 
-# Community profile
+## Community profile
 Fill out the next parts
 * Description
 * Readme
 * Contributing
 * License
 
-# Badges
+## Badges
 Use badges to make it easy to find basic information about the status of the project.
 
 Examples:
@@ -59,21 +60,21 @@ Examples:
   </a>
   </a>
 
-# Documentation
+## Documentation
 * Write usage documentation in the [website integrations section](https://dev.fingerprintjs.com/docs/)
 * Write API documentation in the repository, add a link to usage documentation at the website
 
-# Tests
+## Tests
 
 Include at least a basic set of (unit) tests.
 
-# Continuous Integration
+## Continuous Integration
 
 Set up a build agent - [GitHub Actions](https://github.com/features/actions)
 * Make it run tests
 * Fail builds on failed tests
 
-# Security
+## Security
 
 * Protect the main branch
 * Access to the repository should be granted only to groups, not users
@@ -81,15 +82,19 @@ Set up a build agent - [GitHub Actions](https://github.com/features/actions)
 * Use a project group with minimum members for writing access
 * Setup dependabot for detecting vulnerabilities
 
-# Review
+## Review
 
 Ask teammates for review to check the following things:
 * Code is supportable and does what it should
 * There are no secrets and other sensitive data in the repository
 * Try to use this integration as a client
 
-# Publishing
+## Publishing
 * Don't automate the publishing of sensitive packages.
 * Use [environments](https://docs.github.com/en/actions/deployment/targeting-different-environments/using-environments-for-deployment) to store secrets, not in `Repository secrets` or `Organization secrets`
   * Restrict branches that allowed to run publishing workflow
   * Require review before starting publishing workflow
+
+## Misc
+* A repository contains `CHANGELOG.md`.
+* A repository utilizes tags and releases feature.
