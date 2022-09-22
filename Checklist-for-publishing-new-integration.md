@@ -59,6 +59,9 @@ Examples:
     <img src="https://img.shields.io/discord/852099967190433792?style=logo&label=Discord&logo=Discord&logoColor=white" alt="Discord server">
   </a>
   </a>
+* Documentation <a href="https://fingerprintjs.github.io/fingerprintjs-pro-react/">
+     <img src="https://img.shields.io/badge/-Documentation-green" alt="Discord server">
+   </a>
 
 ## Documentation
 * Write usage documentation in the [website integrations section](https://dev.fingerprintjs.com/docs/)
