@@ -3,6 +3,7 @@
 For preparing the repository to release, please check the next steps.
 
 * [Repository name](#Repository-name)
+* [Versioning](#Versioning)
 * [Tags](#Tags)
 * [Dedicate a maintainer](#Dedicate-a-maintainer)
 * [Community profile](#Community-profile)
@@ -19,6 +20,11 @@ For preparing the repository to release, please check the next steps.
 
 - The repository name should follow [naming conventions](https://github.com/fingerprintjs/home/wiki/FingerprintJS-Naming-Conventions).
 - `main` branch instead of `master` branch is used.
+
+## Versioning
+- We use [semver](https://semver.org/) for our repos
+- In develop state start with `0` major version (`0.0.1`, `0.1.0`...)
+- Make major release `1.0.0` only when the product passed the integration checklist and was tested by another teammate
 
 ## Tags
 
