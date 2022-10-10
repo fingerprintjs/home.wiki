@@ -25,6 +25,7 @@ For preparing the repository to release, please check the next steps.
 - We use [semver](https://semver.org/) for our repos
 - In develop state start with `0` major version (`0.0.1`, `0.1.0`...)
 - Make major release `1.0.0` only when the product passed the integration checklist and was tested by another teammate
+- In most of our repos we use [semantic-release](https://github.com/semantic-release/semantic-release) to automate the versioning process. You can find its example configuration in our [template repository](https://github.com/fingerprintjs/library-template-typescript)
 
 ## Tags
 
