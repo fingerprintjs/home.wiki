@@ -91,6 +91,8 @@ Set up a build agent - [GitHub Actions](https://github.com/features/actions)
 * Use integrations group for reading access
 * Use a project group with minimum members for writing access
 * Setup dependabot for detecting vulnerabilities
+
+### Secrets
 * Don't add secrets without environment
 * Use test environment for non-sensitive secrets for testing like `requestId` and `publicKey`
 * Use production environment for sensitive deploy secrets like registry tokens and `GH_RELEASE_TOKEN`. Protect this environment and add reviewers for approving workflow before run.
