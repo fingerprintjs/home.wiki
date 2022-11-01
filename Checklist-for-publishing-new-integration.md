@@ -113,6 +113,7 @@ Ask teammates for review to check the following things:
 ## Misc
 * A repository contains `CHANGELOG.md`.
 * A repository utilizes tags and releases feature.
+* Integration send `integrationInfo` with each request
 * Before releasing 1.0.0 version Readme should contain WIP warning
   ```
   > :warning: **Work in progress**: This is a beta version of the library
