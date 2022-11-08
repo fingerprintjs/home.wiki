@@ -77,6 +77,7 @@ Examples:
 ## Tests
 
 Include at least a basic set of (unit) tests.
+You can add code coverage to improve the repository's appearance. Use this [pr](https://github.com/fingerprintjs/library-template-typescript/pull/13/files) as a guide.
 
 ## Continuous Integration
 
