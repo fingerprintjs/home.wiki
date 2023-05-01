@@ -90,8 +90,8 @@ Set up a build agent - [GitHub Actions](https://github.com/features/actions)
 
 * Protect the main branch
 * Access to the repository should be granted only to groups, not users
-* Use integrations group for reading access
-* Use a project group with minimum members for writing access
+* Use integrations group for writing access
+* Use a special group for admin access
 * Setup dependabot for detecting vulnerabilities
 
 ### Secrets
