@@ -120,4 +120,5 @@ Ask teammates for review to check the following things:
   ```
   > :warning: **Work in progress**: This is a beta version of the library
   ```
+* For Server SDKs make sure that they will not crash in case of a broken data contract from the Server API, for the test you can use [get_event_extra_fields.json](https://fingerprintjs.github.io/fingerprint-pro-server-api-openapi/examples/get_event_extra_fields.json) as mock.
 
