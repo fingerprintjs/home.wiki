@@ -74,7 +74,7 @@ Examples:
 * Write usage documentation in the [website integrations section](https://dev.fingerprintjs.com/docs/)
 * Write API documentation in the repository, add a link to usage documentation at the website
 * Prepare the integration page for the dashboard App Settings section.
-* The readme communicates the supported versions of internal dependencies (e.g. supported versions of React, Node.js, or react-native) and sets correct expectations for future updates and supported versions.
+* The readme communicates the supported versions of internal dependencies (e.g. supported versions of React, Node.js, or react-native) and sets correct expectations for future updates and supported versions. We have an [awesome guide](https://www.notion.so/fingerprintjs/Writing-DX-GitHub-Readmes-9556ed587c0749b29f32a18017413cbc) how to write the Readme.
 
 ## Tests
 
