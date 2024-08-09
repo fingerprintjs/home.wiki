@@ -55,6 +55,8 @@ Fill out the next parts
 ## Badges
 Use badges to make it easy to find basic information about the status of the project.
 
+If there are no default badge for your technology or you don't like how it looks, you can use [shields.io](https://shields.io/) to create it. With [Dynamic JSON Badge](https://shields.io/badges/dynamic-json-badge) feature you can even parse the latest version as we made for terraform.
+
 Examples:
 * Build status <a href="https://github.com/fingerprintjs/fingerprintjs/actions/workflows/test.yml">
     <img src="https://github.com/fingerprintjs/fingerprintjs/actions/workflows/test.yml/badge.svg?branch=v2" alt="Build status">
@@ -69,6 +71,10 @@ Examples:
 * Documentation <a href="https://fingerprintjs.github.io/fingerprintjs-pro-react/">
      <img src="https://img.shields.io/badge/-Documentation-green" alt="Discord server">
    </a>
+* Terraform <a href="https://registry.terraform.io/modules/fingerprintjs/fingerprint-cloudfront-proxy-integration/aws/latest">
+     <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fregistry.terraform.io%2Fv2%2Fmodules%2Ffingerprintjs%2Ffingerprint-cloudfront-proxy-integration%2Faws%3Finclude%3Dlatest-version&query=%24.included%5B0%5D.attributes.version&prefix=v&label=Terraform" alt="Terraform registry">
+   </a>
+
 
 ## Documentation
 * Write usage documentation in the [website integrations section](https://dev.fingerprintjs.com/docs/)
